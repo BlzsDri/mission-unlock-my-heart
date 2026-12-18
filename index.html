@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070c0a"><title>MISSION: UNLOCK MY HEART</title>
+<style>
+:root{--bg:#050907;--panel:#0b1410;--green:#65ff9b;--green2:#2dbb70;--muted:#8ca99a;--gold:#e5bd70;--red:#ff6b72;--line:#214b35}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#dcefe3;background:radial-gradient(ellipse at 50% 0%,rgba(26,94,57,.22),transparent 55%),var(--bg);font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;display:flex;align-items:center;justify-content:center;padding:24px 14px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(100,255,150,.08) 4px)}
+.shell{width:min(760px,100%);position:relative}.topline{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px;letter-spacing:2px;margin:0 4px 12px}
+.dot{color:var(--green)}.panel{border:1px solid var(--line);background:rgba(8,17,12,.94);box-shadow:0 0 35px rgba(32,180,92,.09),inset 0 0 30px rgba(32,180,92,.025);padding:clamp(22px,5vw,42px);position:relative}
+.panel:before,.panel:after{content:"";position:absolute;width:18px;height:18px;border-color:var(--gold);border-style:solid}.panel:before{top:-1px;left:-1px;border-width:2px 0 0 2px}.panel:after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+.brand{font-size:12px;letter-spacing:3px;color:var(--gold);text-align:center;margin-bottom:20px}h1,h2{text-align:center;color:var(--green);font-family:Arial,sans-serif;letter-spacing:1px;margin:0}
+h1{font-size:clamp(30px,7vw,54px);line-height:1.08;text-shadow:0 0 18px rgba(101,255,155,.25)}h2{font-size:clamp(24px,5vw,36px);margin-bottom:20px}
+.subtitle{text-align:center;color:var(--muted);font-size:12px;letter-spacing:2px;margin:13px 0 28px}.rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:24px 0}
+.copy{font-family:Arial,sans-serif;font-size:17px;line-height:1.7;text-align:center;color:#dcefe3}.copy p{margin:10px 0}.gold{color:var(--gold)}.green{color:var(--green)}
+.terminal{color:var(--green);font-size:13px;line-height:1.8;background:#030705;border:1px solid #183b29;padding:15px 17px;margin:22px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.cursor{display:inline-block;width:8px;height:1em;background:var(--green);vertical-align:-2px;animation:blink 1s steps(2,start) infinite}@keyframes blink{to{visibility:hidden}}
+button{display:block;margin:22px auto 0;padding:13px 22px;min-width:190px;color:var(--green);background:#0b1b12;border:1px solid var(--green2);font:700 13px ui-monospace,monospace;letter-spacing:2px;cursor:pointer;transition:.2s;text-transform:uppercase}
+button:hover{background:#123321;box-shadow:0 0 18px rgba(101,255,155,.18)}button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.progress{display:flex;justify-content:center;gap:9px;margin:0 0 28px}.progress span{width:38px;height:4px;background:#1a3024}.progress span.active,.progress span.done{background:var(--green);box-shadow:0 0 9px rgba(101,255,155,.45)}
+.level-tag{text-align:center;color:var(--gold);font-size:11px;letter-spacing:2px;margin-bottom:12px}.message{font-family:Arial,sans-serif;text-align:center;line-height:1.65;font-size:16px;margin:0 auto 20px;max-width:570px}
+.codebox{font-size:clamp(16px,4vw,23px);color:var(--green);letter-spacing:2px;text-align:center;background:#030705;border:1px solid #214b35;padding:19px 10px;margin:22px 0;line-height:1.7;overflow-wrap:anywhere}
+.small{font-size:12px;color:var(--muted);text-align:center;line-height:1.7}.inputrow{display:flex;gap:9px;max-width:440px;margin:18px auto 0}
+input{min-width:0;flex:1;background:#030705;border:1px solid #38664b;color:var(--green);padding:14px;font:16px ui-monospace,monospace;text-align:center;text-transform:uppercase;letter-spacing:2px}
+.inputrow button{margin:0;min-width:112px;padding:12px}.feedback{text-align:center;min-height:28px;margin:14px 0 0;font-size:12px;letter-spacing:1px;color:var(--red)}.feedback.success{color:var(--green)}
+.hint{display:none;text-align:center;color:var(--gold);font-size:13px;line-height:1.6;margin:14px auto 0;max-width:500px}.hint.show{display:block}.hintbtn{min-width:0;padding:8px 13px;margin:14px auto 0;border-color:#826b3f;color:var(--gold);font-size:11px}
+.footer{text-align:center;color:#557565;font-size:10px;letter-spacing:2px;margin:16px 0 0}.hidden{display:none!important}.finalcode{font-size:clamp(48px,12vw,82px);font-weight:bold;letter-spacing:14px;text-align:center;color:var(--gold);text-shadow:0 0 22px rgba(229,189,112,.25);margin:25px 0}
+@media(max-width:480px){.topline{font-size:9px;letter-spacing:1px}.inputrow{flex-direction:column}.inputrow button{width:100%}.copy{font-size:16px}}
+</style></head>
+<body><main class="shell">
+<div class="topline"><span><span class="dot">●</span> SECURE CONNECTION</span><span>ENCRYPTION: ACTIVE</span></div>
+<section class="panel"><div class="brand">[ CLASSIFIED // PERSONAL MISSION ]</div>
+<section id="intro"><h1>MISSION:<br>UNLOCK MY HEART</h1><div class="subtitle">A LITTLE LOGIC. A LITTLE LOVE. ONE BIG SECRET.</div>
+<div class="terminal" id="boot"></div><div class="copy">
+<p>Welcome, Operator.</p><p>You are attempting to access a classified file.</p><p>The system's security protocol has been activated.</p>
+<p>To gain access, you must complete <span class="gold">3 security levels</span>.</p><p class="gold">Warning: logic, creativity, and a little patience are required.</p></div>
+<div class="rule"></div><p class="small">READY TO HACK?</p><button id="start">INITIATE MISSION</button></section>
+<section id="game" class="hidden"><div class="progress"><span id="p1" class="active"></span><span id="p2"></span><span id="p3"></span></div>
+<div class="level-tag" id="leveltag">SECURITY LEVEL 01</div><h2 id="leveltitle">TWO MINDS</h2><div class="message" id="story"></div>
+<div class="terminal" id="puzzle"></div><div class="small" id="instruction"></div>
+<div class="inputrow"><input id="answer" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Your answer" placeholder="ENTER YOUR ANSWER"><button id="submit">SUBMIT</button></div>
+<div id="feedback" class="feedback" aria-live="polite"></div><button id="hintbtn" class="hintbtn">REQUEST A HINT</button><div id="hint" class="hint"></div></section>
+<section id="final" class="hidden"><div class="level-tag">ALL SECURITY LEVELS COMPLETED</div><h1>ACCESS GRANTED <span class="gold">♥</span></h1><div class="rule"></div>
+<div class="copy"><p class="green"><strong>TWO MINDS. FOUR HANDS. SIX SECONDS OF PEACE.</strong></p><p>Different personalities. Different perspectives. One connection.</p><p class="gold">And somehow, it just works.</p></div>
+<div class="terminal">THREE WORDS. THREE NUMBERS. ONE FINAL CODE.<br><br>CONVERT YOUR THREE DECODED WORDS INTO NUMBERS.<br>ENTER THEM IN THE CORRECT ORDER.</div>
+<div class="small">FINAL ACCESS CODE</div><div class="finalcode">246</div><div class="copy"><p>UNLOCK YOUR REWARD, OPERATOR.</p><p class="gold">PATIENT LEVEL: QUESTIONABLE.<br>LOVE LEVEL: UNLIMITED. ♥</p></div></section>
+</section><div class="footer">MISSION: UNLOCK MY HEART <span class="dot">///</span> CONNECTION STATUS: PERSONAL</div></main>
+<script>
+const levels=[
+{tag:"SECURITY LEVEL 01",title:"TWO MINDS",story:"Every system has two states: 0 and 1.<br><br>But the best things in life are not built by a single mind.<br><br>Sometimes, two different minds create the perfect connection.",puzzle:"ENCRYPTED MESSAGE DETECTED.\\n\\n01010100 01010111 01001111",instruction:"Each sequence contains 8 bits. Decode the message using the ASCII character table. What word is hidden in the transmission?",answer:"TWO",hint:"Try converting each 8-bit binary sequence into its decimal value, then look up the matching ASCII character.",success:"TWO MINDS DETECTED. CONNECTION ESTABLISHED."},
+{tag:"SECURITY LEVEL 02",title:"FOUR HANDS",story:"Two people. Four hands.<br><br>Different skills, different ideas, sometimes completely different opinions.<br><br>But somehow, we always find a way to make things work.",puzzle:"ACCESSING ENCRYPTED DATA...\\n\\n46 – 4F – 55 – 52",instruction:"Each pair represents one ASCII character. Decode the hexadecimal sequence. What word does the system reveal?",answer:"FOUR",hint:"Hexadecimal uses 16 symbols: 0–9 and A–F. Convert each pair into its ASCII character.",success:"TEAMWORK PROTOCOL: ACTIVATED."},
+{tag:"SECURITY LEVEL 03",title:"SIX SECONDS OF PEACE",story:"WARNING: RELATIONSHIP SYSTEM DETECTED.<br><br>Patience is required.<br><br>Especially when two stubborn minds try to agree on one solution.<br><br>Estimated time before the next playful argument: <span class='gold'>6 seconds.</span>",puzzle:"FINAL ENCRYPTED TRANSMISSION DETECTED.\\n\\n... / .. / -..-",instruction:"Decode the Morse code. What word is hidden in the signal?",answer:"SIX",hint:"In Morse code, each group of dots and dashes represents one letter. The slash separates the letters.",success:"PATIENT LEVEL: QUESTIONABLE. LOVE LEVEL: UNLIMITED."}
+];
+let current=0;const $=id=>document.getElementById(id);function show(id){$(id).classList.remove("hidden")}function hide(id){$(id).classList.add("hidden")}
+function loadLevel(){const l=levels[current];$("leveltag").textContent=l.tag;$("leveltitle").textContent=l.title;$("story").innerHTML=l.story;$("puzzle").textContent=l.puzzle;$("instruction").textContent=l.instruction;$("answer").value="";$("feedback").textContent="";$("feedback").className="feedback";$("hint").textContent=l.hint;$("hint").classList.remove("show");$("hintbtn").textContent="REQUEST A HINT";for(let i=1;i<=3;i++)$("p"+i).className=i<current+1?"done":i===current+1?"active":"";$("answer").focus()}
+function submit(){const val=$("answer").value.trim().toUpperCase().replace(/\\s+/g," ");if(val===levels[current].answer){$("feedback").textContent="✓ "+levels[current].success;$("feedback").className="feedback success";$("submit").disabled=true;setTimeout(()=>{current++;if(current<levels.length){$("submit").disabled=false;loadLevel()}else{hide("game");show("final")}},1500)}else{$("feedback").textContent="ACCESS DENIED — INVALID RESPONSE. TRY AGAIN.";$("feedback").className="feedback"}}
+$("start").addEventListener("click",()=>{hide("intro");show("game");loadLevel()});$("submit").addEventListener("click",submit);$("answer").addEventListener("keydown",e=>{if(e.key==="Enter")submit()});
+$("hintbtn").addEventListener("click",()=>{$("hint").classList.toggle("show");$("hintbtn").textContent=$("hint").classList.contains("show")?"HIDE HINT":"REQUEST A HINT"});
+const bootLines=["SYSTEM INITIALIZING...","LOADING PERSONAL CONNECTION PROTOCOL...","3 SECURITY LEVELS DETECTED.","OPERATOR ACCESS: PENDING."];let line=0;
+function typeBoot(){if(line<bootLines.length){$("boot").textContent+=bootLines[line]+"\\n";line++;setTimeout(typeBoot,420)}else{$("boot").innerHTML=$("boot").textContent+'<span class="cursor"></span>'}}typeBoot();
+</script></body></html>
